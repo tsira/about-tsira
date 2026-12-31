@@ -1,0 +1,49 @@
+name: Check and deploy GitHub Pages (Node 24)
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Verify Node 24 and check JavaScript
+        run: |
+          node -e "console.log(process.version); if (process.versions.node.split('.')[0] !== '24') process.exit(1)"
+          node --check assets/site.js
+      - name: Stage the public files
+        run: |
+          mkdir -p _site
+          cp index.html about.html .nojekyll _site/
+          cp -R assets _site/assets
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request'
+        with:
+          path: _site
+          include-hidden-files: true
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5
