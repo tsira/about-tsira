@@ -33,9 +33,8 @@ h1 { font: 400 clamp(2.65rem, 6vw, 4.5rem)/1.02 var(--serif); letter-spacing: -.
 .about-intro { display: block; }
 .about-intro .intro-copy { max-width: 64ch; }
 nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; }
-.portrait { width: 104px; margin-top: 3.4rem; }
-.sea-stamp svg { display: block; width: 100%; height: auto; }
-.horizon-sun { transform: translate(var(--sun-x, 0px), var(--sun-y, 0px)); }
+.portrait { width: 104px; margin-top: 3.4rem; perspective: 600px; }
+.portrait img { display: block; width: 100%; height: auto; border-radius: 8px; border-bottom: 4px solid var(--sunset); transform-origin: center; }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: .75rem 1.6rem; margin-top: 1.75rem; }
 .button { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; background: var(--ocean); color: var(--paper); padding: .65rem 1.1rem; border-radius: 4px; text-decoration: none; font-size: .875rem; font-weight: 500; }
 .button:hover { background: #174c5b; }
@@ -81,8 +80,13 @@ h3 { font: 400 1.8rem/1.18 var(--serif); letter-spacing: -.015em; }
 @media (prefers-reduced-motion: no-preference) {
   html { scroll-behavior: smooth; }
   .button { transition: background .15s ease; }
-  .horizon-sun { transition: transform .16s ease-out; }
   .small-detour[open] .little-boat { animation: sail-in 1.4s ease-out both; }
+}
+@media (prefers-reduced-motion: no-preference) and (pointer: fine) {
+  .portrait img {
+    transform: translate3d(var(--portrait-x, 0px), var(--portrait-y, 0px), 0) rotateX(var(--portrait-rx, 0deg)) rotateY(var(--portrait-ry, 0deg));
+    transition: transform .18s ease-out;
+  }
 }
 @keyframes sail-in { from { transform: translateX(-65px); } to { transform: translateX(0); } }
 @media print {
