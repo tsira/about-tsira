@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 340" fill="none">
+<defs>
+ <filter id="rough" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".035 .11" numOctaves="3" seed="17" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/></filter>
+ <filter id="dry" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" seed="7"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".12"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+</defs>
+<g filter="url(#rough)">
+ <!-- Marks remain separate, like paint dragged across rough paper. -->
+ <path d="M46 130C212 95 322 137 462 110S701 90 822 116" stroke="#dee4d9" stroke-width="28" stroke-linecap="round" opacity=".48"/>
+ <path d="M1045 85c42-17 104-16 140-2" stroke="#e6dfca" stroke-width="9" stroke-linecap="round"/>
+ <path d="M998 102c22-10 40-9 59-6" stroke="#d9e1d9" stroke-width="8" stroke-linecap="round"/>
+ <path d="M1172 122c26 1 63 7 92-1" stroke="#cdd9d4" stroke-width="5" stroke-linecap="round"/>
+ <circle cx="1142" cy="126" r="35" fill="#edb449" opacity=".8"/>
+ <path d="M1118 104c20-12 42-6 51 11M1111 127c8-27 46-39 61-14" stroke="#f3c96c" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+ <path d="M0 230c76-12 104-29 161-25 66 4 73-16 120-32 30-10 51-18 71-40 12-14 21-30 39-38 12-7 12-18 23-17 12 1 17 18 31 26 17 10 14 22 36 28 21 6 32 29 54 37 49 18 80 11 126 32l64 33H0" fill="#a8c1bc"/>
+ <path d="M320 156l33-24c15-14 26-42 39-38 10-10 12-21 23-15 7 6 7 18 21 23l24 27-22-6-11 8-10-15-12 12-9-6-13 17-11-4-15 17z" fill="#f4f1e5"/>
+ <path d="M323 166c29-22 47-28 64-56M431 116c20 18 33 39 65 44" stroke="#779e9c" stroke-width="7" stroke-linecap="round" opacity=".6"/>
+ <path d="M0 244c69-19 88-39 143-42 39-2 49-30 86-34 15-3 29-16 45-15 18 3 34 23 49 29 29 8 49 34 89 40l97 28H0" fill="#789e94"/>
+ <path d="M14 234c59-11 89-41 130-36M163 198l60-27M285 176l42 17" stroke="#8caf9d" stroke-width="12" stroke-linecap="round"/>
+ <path d="M514 243c113-43 177-29 275-22 105 9 189-11 282-35 61-15 88 1 149 8 81 8 143-9 220-22v142H498z" fill="#b7ccc3"/>
+ <path d="M684 236c70-6 165 4 232-4 93-8 161-24 231-23 98 1 187-17 293-20" stroke="#97b6ad" stroke-width="12" stroke-linecap="round"/>
+ <path d="M395 248c136-2 216 12 320 7 123-5 243-22 380-13 143 8 225-12 345-8v106H0v-85z" fill="#92b9b5"/>
+ <path d="M370 267c177-1 282 17 435 3s217-10 348-8 203-8 287-10" stroke="#6b9f9f" stroke-width="14" stroke-linecap="round"/>
+ <path d="M514 285c97 10 168 4 257-1M878 279c106-7 198-5 295-6M1233 272l121-7" stroke="#4d8a94" stroke-width="6" stroke-linecap="round"/>
+ <path d="M186 310c140-28 231 2 345 1 104-2 158-15 264-9 157 9 291-12 645-13v51H0z" fill="#4c858a" opacity=".7"/>
+ <path d="M360 325c100-6 173 6 231 2M633 315c127-3 195 7 310-5M1054 318l176-9M1286 321l139-7" stroke="#2d6c7b" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+ <path d="M532 275l80 3M800 262l71-1M1025 291l44-3M1183 255l71 1M1353 281l62-2" stroke="#e4e8d8" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+ <path d="M1129 245l37 1M1121 254l46 2M1115 264l60 2" stroke="#edcf89" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+ <!-- A trail winds out of the trees to the water. -->
+ <path d="M0 215c50 4 81-22 115-20 43 3 65 26 102 27 53 0 89 38 134 45 28 7 83 7 110 22-56 15-122 14-168 51H0z" fill="#50766a"/>
+ <path d="M4 241c43-10 67-23 106-22 50 2 55 22 92 19 53-2 73 29 121 37" stroke="#64846f" stroke-width="22" stroke-linecap="round"/>
+ <path d="M23 310c68-46 94-18 153-36s22-29 41-37c20-7 47 9 70 15" stroke="#c2b381" stroke-width="12" stroke-linecap="round"/>
+ <path d="M36 312c57-31 77-19 112-28" stroke="#e3cf99" stroke-width="4" stroke-linecap="round"/>
+ <!-- Finger-painted cedar silhouettes. -->
+ <g stroke-linecap="round">
+  <path d="M60 178v139M137 200v105M24 207v117M194 211v102" stroke="#385c52" stroke-width="7"/>
+  <path d="M62 133l-22 41 20-6-38 43 36-9-47 45 48-14-38 36 38-4M62 135l19 37-15-4 30 42-31-9 42 45-41-11 31 32-34-5" stroke="#365f54" stroke-width="13"/>
+  <path d="M139 161l-15 29 13-2-26 33 27-8-37 38 35-8-26 31 27-5M139 160l17 30-14-4 27 35-27-7 36 37-34-7 25 29-27-5" stroke="#3d685b" stroke-width="10"/>
+  <path d="M26 170L9 201l15-3-24 32 22-5-20 31 20-5M25 171l17 31-14-5 28 35-29-8 29 36-29-10" stroke="#3b6658" stroke-width="11"/>
+  <path d="M195 182l-13 24 12-2-22 27 23-5-28 32 26-6M195 182l14 24-12-1 23 28-24-6 30 33-29-8" stroke="#345d50" stroke-width="9"/>
+  <path d="M53 176l-12 16M45 206l-16 18M73 215l18 16M131 208l-10 13M148 236l14 13M21 218l-14 14" stroke="#7b9876" stroke-width="4" opacity=".7"/>
+ </g>
+ <path d="M0 333c71-17 104-15 154-17M178 329l46-6" stroke="#355e54" stroke-width="20" stroke-linecap="round"/>
+ <path d="M41 332l29-6M90 321l31-4M252 321l39-4" stroke="#75917a" stroke-width="4" stroke-linecap="round"/>
+</g>
+<path d="M0 0h1440v340H0z" fill="transparent" filter="url(#dry)" opacity=".19"/>
+</svg>

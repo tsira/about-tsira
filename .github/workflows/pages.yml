@@ -24,27 +24,21 @@ jobs:
 
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: '24'
+          node-version: '26'
           package-manager-cache: false
 
-      - name: Check JavaScript syntax
-        run: node --check assets/site.js
-
-      - name: Verify the site has no third-party dependencies
+      - name: Verify Node 26 and check JavaScript syntax
         run: |
-          if grep -rnE 'https?://' index.html about.html assets/styles.css assets/site.js \
-            | grep -vE 'www\.w3\.org/2000/svg|http-equiv'; then
-            echo "::error::External URL found; this site must stay fully self-hosted." >&2
-            exit 1
-          fi
-          for f in index.html about.html; do
-            grep -q 'http-equiv="Content-Security-Policy"' "$f" || { echo "::error::$f is missing its CSP" >&2; exit 1; }
-          done
+          node -e "console.log(process.version); if (process.versions.node.split('.')[0] !== '26') process.exit(1)"
+          node --check assets/site.js
+
+      - name: Verify site structure, local links, and self-hosted resources
+        run: python3 scripts/check_site.py .
 
       - name: Stage the public files
         run: |
           mkdir -p _site
-          cp index.html about.html .nojekyll _site/
+          cp index.html about.html why-i-moved-closer-to-the-work.html .nojekyll _site/
           cp -R assets _site/assets
 
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
