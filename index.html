@@ -3,83 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self' data:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <meta name="description" content="Organizational leadership, AI-native engineering, and the testing and verification practices that make faster delivery dependable.">
-  <meta name="theme-color" content="#F6F3EB">
+  <meta name="description" content="Tagh Sira on engineering leadership, learning AI firsthand, and helping teams deliver the right thing with confidence.">
+  <meta name="theme-color" content="#f7f3e9">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Tagh Sira · Engineering Leader">
-  <meta property="og:description" content="Organizational leadership, AI-native development, and making faster engineering dependable.">
-  <title>Tagh Sira · Engineering Leader</title>
+  <meta property="og:title" content="Engineering Leader · Tagh Sira">
+  <meta property="og:description" content="Tagh Sira on engineering leadership, learning AI firsthand, and helping teams deliver the right thing with confidence.">
+  <title>Engineering Leader · Tagh Sira</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/fonts.css">
   <link rel="stylesheet" href="./assets/styles.css">
+  <link rel="stylesheet" href="./assets/scenery.css">
   <script src="./assets/site.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="site-shell">
-    <header class="site-header">
-      <a class="wordmark" href="./" aria-label="Tagh Sira homepage">Tagh Sira</a>
-      <nav aria-label="Main navigation">
-        <a href="#work">Work</a>
-        <a href="#writing">Writing</a>
-        <a href="./about.html">About</a>
-        <a href="#connect">Connect</a>
-      </nav>
-    </header>
-
-    <main id="main">
+<header class="site-header shell">
+    <a class="wordmark" href="./index.html" aria-label="Tagh Sira homepage">Tagh Sira<span aria-hidden="true">.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="./index.html#writing">Writing</a>
+      <a href="./about.html">About</a>
+      <a href="./index.html#connect">Connect</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="home-grid shell">
       <section class="intro" aria-labelledby="intro-title">
-        <div class="intro-text">
-          <p class="eyebrow">Thinking, work &amp; reflections</p>
-          <h1 id="intro-title">Engineering Leader</h1>
-          <p class="intro-copy">I'm interested in helping engineering teams increase their output—and building the leadership, testing, and verification practices that make that speed dependable.</p>
-          <p class="intro-copy">I'm an engineering manager at Shopify. My experience spans Microsoft, Bayer, Unity, LaunchDarkly, and Submittable—my most recent role before Shopify.</p>
-          <div class="actions">
-            <a class="button" href="./about.html">About my work</a>
-            <a class="text-link" href="#writing">Writing &amp; reflections</a>
-          </div>
-        </div>
-        <figure class="portrait" data-portrait>
-          <img src="./assets/tagh-sira.svg" width="400" height="400" alt="Pixel-art profile portrait of Tagh Sira" decoding="async" fetchpriority="high">
-        </figure>
+        <div class="identity"><figure class="portrait" data-portrait><img src="./assets/tagh-sira.svg" width="400" height="400" alt="Pixel-art profile portrait of Tagh Sira" fetchpriority="high" decoding="async"></figure><div><p class="location">Pacific Northwest</p><p class="signature">Hello, I’m Tagh.</p></div></div>
+        <h1 id="intro-title">Engineering<br><span class="paint-underline">Leader</span></h1>
+        <p class="intro-copy">I help engineering teams deliver the right thing with confidence.</p>
+        <p class="intro-copy">I’m an engineering manager at <strong>Shopify</strong>, learning firsthand how AI is changing the way we build software. Before that, I was a Director at <strong>Submittable</strong>, building the leadership, structure, and operating discipline that help teams scale.</p>
+        <p class="intro-copy">My experience also spans Microsoft, Bayer, Unity, and LaunchDarkly.</p>
+        <a class="inline-link" href="./about.html">A little more about me <span aria-hidden="true">↗</span></a>
       </section>
-      <p class="context">Organizational leadership · AI-native development · Dependable delivery</p>
-
-      <section class="section" id="work" aria-labelledby="work-title">
-        <div class="section-heading">
-          <h2 id="work-title">Selected work</h2>
-          <p class="metadata">Coming soon</p>
-        </div>
-        <p class="connect-copy">I'm putting together case studies about building engineering organizations and changing how teams deliver. I'll share the context, decisions, tradeoffs, and lessons here.</p>
-      </section>
-
-      <section class="section" id="writing" aria-labelledby="writing-title">
-        <div class="section-heading">
-          <h2 id="writing-title">Writing &amp; reflections</h2>
-          <p class="metadata">Coming soon</p>
-        </div>
-        <p class="connect-copy">Essays on engineering leadership, career transitions, and AI-native development are on the way—with shorter notes when I have something useful to share.</p>
-      </section>
-
-      <section class="section" id="connect" aria-labelledby="connect-title">
-        <div class="section-heading">
-          <h2 id="connect-title">Ways to connect</h2>
-          <p class="metadata">Conversations worth having</p>
-        </div>
-        <p class="connect-copy">I'm happy to exchange ideas about engineering leadership, career transitions, and the technical and organizational tradeoffs of building with AI.</p>
-        <p class="connect-copy">I'm also open to mentoring and connecting with other engineering leaders.</p>
-      </section>
-    </main>
-    <footer class="site-footer">
-      <div><p>Tagh Sira · Thinking, work, and the occasional note.</p>
-        <details class="small-detour"><summary>A small detour</summary>
-          <div class="detour-scene" aria-hidden="true"><svg viewBox="0 0 240 56" width="240" height="56"><path class="detour-wave" d="M0 46q20-8 40 0t40 0t40 0t40 0t40 0t40 0"/><g class="little-boat"><path d="M94 38h39l-7 8h-25Z" fill="var(--ocean)"/><path d="M112 8v27H96Z" fill="var(--sunset)"/><path d="M116 15v20h14Z" fill="var(--stone)"/></g></svg></div>
-          <p>A little room for curiosity. Even here.</p>
-        </details>
+      <div class="work-column">
+        <section id="writing" aria-labelledby="writing-title">
+          <div class="section-heading"><h2 id="writing-title">Writing &amp; reflections</h2><span class="eyebrow">01 essay</span></div>
+          <article class="essay-entry">
+            <div class="topic">Career transitions &nbsp; / &nbsp; Learning AI</div>
+            <h3 class="essay-title"><a href="./why-i-moved-closer-to-the-work.html">Why I moved closer<br>to the work</a></h3>
+            <p>On moving from Director to Engineering Manager, learning AI firsthand, and bringing leadership experience along.</p>
+            <span class="entry-meta">By Tagh Sira &nbsp; · &nbsp; 4 min read</span>
+          </article>
+        </section>
+        <section class="coming-work" id="work" aria-labelledby="work-title">
+          <h2 id="work-title">Selected work <span class="coming-label">In the making</span></h2>
+          <p>Case studies are coming soon. The context, decisions, tradeoffs, and lessons behind the work.</p>
+        </section>
       </div>
-      <a href="#main">Back to top</a>
-    </footer>
+    </div>
+    <section class="connect-strip shell" id="connect" aria-labelledby="connect-title">
+      <div><h2 id="connect-title">Ways to connect</h2><p>Engineering leadership, career transitions, and the technical and organizational tradeoffs of building with AI. I’m open to mentoring and exchanging ideas with other engineering leaders.</p><div class="connect-links"><a href="https://github.com/tsira">Find me on GitHub ↗</a></div></div>
+      <div class="personal-note"><p><strong>Away from the keyboard</strong><br>I live in the Pacific Northwest, love aviation, and enjoy hiking. There’s a little of that world down here, too.</p></div>
+    </section>
+  </main>
+  <div class="landscape" data-landscape>
+    <div class="landscape-tools"><button class="scenic-button" data-flight type="button">Take the scenic route <span aria-hidden="true">↗</span></button></div>
+    <img class="shoreline-art" src="./assets/shoreline.svg" width="1440" height="340" alt="A minimal Pacific Northwest shoreline with snowy mountains, cedar trees, a winding trail, ocean, and an amber sun." decoding="async">
+    <div class="flight" aria-hidden="true"><img src="./assets/plane-minimal.svg" width="320" height="160" alt="" decoding="async"></div>
+    <div class="canoe-scene">
+      <img class="surf-wave" src="./assets/wave-minimal.svg" width="300" height="100" alt="" aria-hidden="true" decoding="async">
+      <button class="canoe-button" data-canoe type="button" aria-label="Catch a wave in the Hawaiian outrigger canoe"><img src="./assets/canoe-minimal.svg" width="160" height="80" alt="" decoding="async"></button>
+      <span class="canoe-label" aria-hidden="true">Catch a little wave.</span>
+    </div>
+    <p class="scene-status" role="status" data-scene-status></p>
   </div>
+  <footer class="site-footer shell"><p><span class="footer-word">Tagh Sira</span> &nbsp; · &nbsp; Always learning.</p><a href="#main">Back to top ↑</a></footer>
 </body>
 </html>
